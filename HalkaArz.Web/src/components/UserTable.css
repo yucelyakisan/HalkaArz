@@ -1,0 +1,64 @@
+.roles-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.role-tag {
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.role-tag-small {
+  max-width: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.no-roles {
+  color: #999;
+  font-size: 12px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .roles-container {
+    gap: 2px;
+  }
+
+  .role-tag {
+    max-width: 90px;
+    font-size: 12px;
+  }
+
+  .role-tag-small {
+    max-width: 70px;
+    font-size: 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .roles-container {
+    gap: 2px;
+  }
+
+  .role-tag {
+    max-width: 60px;
+    font-size: 11px;
+  }
+
+  .role-tag-small {
+    max-width: 50px;
+    font-size: 11px;
+  }
+
+  .no-roles {
+    font-size: 11px;
+  }
+}
